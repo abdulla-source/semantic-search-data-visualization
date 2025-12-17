@@ -1,0 +1,39 @@
+Source,Relationship,Target
+RESTORAN,ega,Menyu
+Menyu,ega,Taomlar
+Menyu,ega,Desertlar
+Menyu,ega,Ichimliklar
+RESTORAN,ega,Xizmat
+Xizmat,ega,Professional
+RESTORAN,ega,Atmosfera
+Atmosfera,ega,Musiqa
+Atmosfera,ega,Interyer
+RESTORAN,ega,NarxArzon
+RESTORAN,ega,NarxOrta
+RESTORAN,ega,NarxYuqori
+RESTORAN,ega,Innovatsion_Xizmatlar
+Innovatsion_Xizmatlar,ega,Yetkazib_berish
+Innovatsion_Xizmatlar,ega,Onlayn_buyurtma
+Innovatsion_Xizmatlar,ega,Tematik_kechalar
+RESTORAN,ega,Mijoz_sharhlari
+RESTORAN,ega,Onlayn_reyting
+
+999_Milliy_Taomlar_Restoran,menu,Taomlar
+999_Milliy_Taomlar_Restoran,menu,Desertlar
+999_Milliy_Taomlar_Restoran,menu,Ichimliklar
+999_Milliy_Taomlar_Restoran,specialtyDish,Palov
+
+McDonalds_Restoran,menu,Hamburgers
+McDonalds_Restoran,menu,French fries
+McDonalds_Restoran,menu,Soft drinks
+McDonalds_Restoran,famousDish,BigMac
+
+Armani_Ristorante_Restoran,menu,Italiyaning nozik taomlari
+Armani_Ristorante_Restoran,menu,Eksklyuziv degustatsiya menyusi
+Armani_Ristorante_Restoran,famousDish,Tortelli Piacentini ravioli
+
+Starbucks_Kafe,menu,Espresso
+Starbucks_Kafe,menu,Latte
+Starbucks_Kafe,menu,Cappuccino
+Starbucks_Kafe,menu,Nonushta mahsulotlari
+Starbucks_Kafe,famousDrink,Frappuccino
